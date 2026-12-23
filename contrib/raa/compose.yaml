@@ -14,7 +14,7 @@ name: raa
 
 services:
   raa:
-    image: ${RAA_IMAGE:-ghcr.io/pando85/passless-raa:latest}
+    image: ${RAA_IMAGE:-ghcr.io/pando85/passless-raa:latest@sha256:450125624c9360126c6ec85b72712216ce3bf6a5a15457cb1d10e23d5df3c1a7}
     restart: unless-stopped
     environment:
       RAA_BACKEND: local
